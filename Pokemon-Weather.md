@@ -34,20 +34,20 @@ Como se trata de uma aplicação Web, o padrão arquitetural escolhido para as c
 
 Distribuição das classes em cada camada:
 ### View: 
-- About. cshtml – Pagina de informações sobre a aplicação
-- Contact.cshtml – Pagina que exibe contatos
-- Index.cshtml – Pagina inicial da aplicação, onde aparece um campo para entrar com o nome da cidade e um botão para fazer a pesquisa.
-- LookUpPokemon.cshtml – Pagina que mostra o resultado da pesquisa.
+- About. cshtml – pagina de informações sobre a aplicação
+- Contact.cshtml – pagina que exibe contatos
+- Index.cshtml – pagina inicial da aplicação, onde aparece um campo para entrar com o nome da cidade e um botão para fazer a pesquisa.
+- LookUpPokemon.cshtml – pagina que mostra o resultado da pesquisa.
 
 ### Controller:
-HomeController: Essa classe é responsável por interpretar as ações do usuário e mapear para as chamadas do Modelo.
+HomeController: essa classe é responsável por interpretar as ações do usuário e mapear para as chamadas do Modelo.
 
 ### Model:
 A camada modelo foi divido em alguns diretórios para facilitar a organização do projeto.
 
 **Data:**
-*  PokemonInfo .cs: Esta classe guarda as informações que serão utilizadas nos algoritmos da camada Model e também nas exibições dos resultados na camada View.
-* PokemonType.cs: Classe que guarda as constantes referentes ao tipo de pokemon.
+*  PokemonInfo .cs: essa classe guarda as informações que serão utilizadas nos algoritmos da camada Model e também nas exibições dos resultados na camada View.
+* PokemonType.cs: classe que guarda as constantes referentes ao tipo de pokemon.
 
 * **Data/Json** 
 – Contém as classes utilizadas para receber as informações enviadas pelas API OpenWeatherMap, e PokéAPI.
@@ -63,7 +63,8 @@ A camada modelo foi divido em alguns diretórios para facilitar a organização 
 
 
 ## Setup:
-* Instalar o Microsoft Visual Studio Community 2019 ou outra versão compatível. É necessário que tenha instalado o módulo “ASP.NET and web development”, caso contrário será necessário instalar.
+* Instalar o Microsoft Visual Studio Community 2019 ou outra versão compatível. 
+É necessário que tenha instalado o módulo “ASP.NET and web development”, caso contrário será necessário instalar.
 * Fazer o clone ou download do projeto em uma pasta local.
 * Abrir o arquivo WeatherPockmonTest.sln no Visual Studio, compilar e executar o projeto. 
 * Ao executar a aplicação é carregado o IIS automaticamente e a página principal da aplicação ira se abrir no seu navegador favorito. 
