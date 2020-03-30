@@ -1,7 +1,9 @@
 ## Introdução
-Porkemon Weather é um projeto que tem como objetivo descobrir onde vive os pokemon no planeta terra.
+Porkemon Weather é um projeto que tem como objetivo descobrir onde vivem os pokemon no planeta terra.
 Imaginando que os pokémon fossem reais, em que lugares do mundo  poderiamos encontrar cada tipo?
-Para essa pergunta foi definido o seguinte requisito. “Eles se dividiram de acordo com o clima do nosso planeta" 
+Para essa pergunta foi definido o seguinte requisito. 
+
+1. Dividir os Pokemon de acordo com o clima do nosso planeta 
 
 Abaixo encontra-se a regras para cada tipo:
 * 	Lugares onde a temperatura for menor (<) que 5ºC, deve-se retornar um pokémon de gelo (ice).
@@ -14,3 +16,10 @@ Abaixo encontra-se a regras para cada tipo:
 *	Para qualquer outra temperatura, deve-se retornar um pokémon do tipo normal.
 *	E, no caso em que esteja chovendo na região um pokémon elétrico (electric) deve ser retornado, independente da temperatura.
 
+2. Em uma página HTML deve ser possível informar uma cidade de qualquer lugar do mundo.
+
+3. De acordo com as condições climáticas desta cidade deve-se exibir um Pokémon baseado em seu tipo (fogo, água, elétrico, etc) seguindo as regras definidas acima.
+
+4. Usar as seguintes API para fazer a cunsulta do tempo e dos tipos de Pokémons que vivem naquela cidade.
+•	Para consultas de condições climáticas utilize a API [OpenWeatherMap](https://openweathermap.org/api);
+•	Para consultas de Pokémons utilize a API [PokéAPI](https://pokeapi.co/docs/v2.html/).
