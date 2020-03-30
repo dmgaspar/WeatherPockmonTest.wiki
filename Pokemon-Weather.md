@@ -53,7 +53,7 @@ A camada modelo foi divido em alguns diretórios para facilitar a organização 
 – Contém as classes utilizadas para receber as informações enviadas pelas API OpenWeatherMap, e PokéAPI.
 
 * **Data/Service**
-* PokemonService.cs:  classe responsável por acessar as API assim como a implementação da lógica de negócio da aplicação relacionadas as informações referentes ao pokemon.
+    * PokemonService.cs:  classe responsável por acessar as API assim como a implementação da lógica de negócio da aplicação relacionadas as informações referentes ao pokemon.
 
 ## Tecnologia:
 *  ASP .NET Core MVC 5.
