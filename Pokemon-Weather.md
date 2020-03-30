@@ -50,7 +50,7 @@ A camada modelo foi divido em alguns diretórios para facilitar a organização 
 * PokemonType.cs: classe que guarda as constantes referentes ao tipo de pokemon.
 
 * **Data/Json** 
-– Contém as classes utilizadas para receber as informações enviadas pelas API OpenWeatherMap, e PokéAPI.
+– Contém as classes utilizadas para receber as informações enviadas pelas API OpenWeatherMap e PokéAPI.
 
 * **Data/Service**
     * PokemonService.cs:  classe responsável por acessar as API assim como a implementação da lógica de negócio da aplicação relacionadas as informações referentes ao pokemon.
