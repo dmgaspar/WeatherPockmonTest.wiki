@@ -1,12 +1,11 @@
 ## Introdução
-Porkemon Weather é um projeto que tem como objetivo descobrir onde vivem os pokemon no planeta terra.
-Imaginando que os pokémon fossem reais, em que lugares do mundo foi definito o seguintes requisito:
+Pokemon Weather é um projeto que tem como objetivo descobrir onde vivem os pokemon no planeta terra.
+Para isso foi definido que eles se dividiriam de acordo com o clima do nosso planeta.
 
 ## Requisitos
 
-1. Dividir os Pokemon de acordo com o clima do nosso planeta 
+1. Regras para cada tipo de pokemon:
 
-Abaixo encontra-se a regras para cada tipo:
 * 	Lugares onde a temperatura for menor (<) que 5ºC, deve-se retornar um pokémon de gelo (ice).
 *	Lugares onde a temperatura estiver entre (>=) 5ºC e (<) 10ºC, deve-se retornar um pokémon do tipo água (water).
 *	Lugares onde a temperatura estiver entre (>=) 12ºC e (<) 15ºC, deve-se retornar um pokémon do tipo grama (grass).
