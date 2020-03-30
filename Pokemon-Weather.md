@@ -1,7 +1,8 @@
 ## Introdução
 Porkemon Weather é um projeto que tem como objetivo descobrir onde vivem os pokemon no planeta terra.
-Imaginando que os pokémon fossem reais, em que lugares do mundo  poderiamos encontrar cada tipo?
-Para essa pergunta foi definido o seguinte requisito. 
+Imaginando que os pokémon fossem reais, em que lugares do mundo foi definito o seguintes requisito:
+
+## Requisitos
 
 1. Dividir os Pokemon de acordo com o clima do nosso planeta 
 
@@ -29,6 +30,7 @@ Abaixo encontra-se a regras para cada tipo:
 *	Se está chovendo ou não;
 *	Nome do Pokémon seguindo as regras acima.
 
+## Arquitetura
 
 
 
