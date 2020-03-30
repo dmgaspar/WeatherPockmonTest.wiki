@@ -37,7 +37,7 @@ Distribuição das classes em cada camada:
 - About. cshtml – Pagina de informações sobre a aplicação
 - Contact.cshtml – Pagina que exibe contatos
 - Index.cshtml – Pagina inicial da aplicação, onde aparece um campo para entrar com o nome da cidade e um botão para fazer a pesquisa.
-LookUpPokemon.cshtml – Pagina que mostra o resultado da pesquisa.
+- LookUpPokemon.cshtml – Pagina que mostra o resultado da pesquisa.
 
 ### Controller:
 HomeController: Essa classe é responsável por interpretar as ações do usuário e mapear para as chamadas do Modelo.
