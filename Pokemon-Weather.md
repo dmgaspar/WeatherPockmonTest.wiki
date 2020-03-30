@@ -30,3 +30,6 @@ Abaixo encontra-se a regras para cada tipo:
 *	Nome do Pokémon seguindo as regras acima.
 
 
+
+
+
