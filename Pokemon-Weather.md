@@ -31,7 +31,7 @@ Abaixo encontra-se a regras para cada tipo:
 *	Nome do Pokémon seguindo as regras acima.
 
 ## Arquitetura
-
+Como se trata de uma aplicação Web, o padrão arquitetural escolhido para as caracteristicas desse projeto foi o MVC(Model-View-Controller). Essa arquitetura usa treis camadas
 
 
 
