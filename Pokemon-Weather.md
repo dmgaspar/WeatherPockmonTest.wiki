@@ -21,5 +21,5 @@ Abaixo encontra-se a regras para cada tipo:
 3. De acordo com as condições climáticas desta cidade deve-se exibir um Pokémon baseado em seu tipo (fogo, água, elétrico, etc) seguindo as regras definidas acima.
 
 4. Usar as seguintes API para fazer a cunsulta do tempo e dos tipos de Pokémons que vivem naquela cidade.
-•	Para consultas de condições climáticas utilize a API [OpenWeatherMap](https://openweathermap.org/api);
-•	Para consultas de Pokémons utilize a API [PokéAPI](https://pokeapi.co/docs/v2.html/).
+*	Para consultas de condições climáticas utilize a API [OpenWeatherMap](https://openweathermap.org/api);
+*	Para consultas de Pokémons utilize a API [PokéAPI](https://pokeapi.co/docs/v2.html/).
