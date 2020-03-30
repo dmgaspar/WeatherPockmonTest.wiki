@@ -46,27 +46,29 @@ HomeController: Essa classe é responsável por interpretar as ações do usuár
 ### Model:
 A camada modelo foi divido em alguns diretórios para facilitar a organização do projeto.
 **Data: **
--  PokemonInfo .cs: Esta classe guarda as informações que serão utilizadas nos algoritmos da camada Model e também nas exibições dos resultados na camada View.
-- PokemonType.cs: Classe que guarda as constantes referentes ao tipo de pokemon.
-**Data/Json** 
+*  PokemonInfo .cs: Esta classe guarda as informações que serão utilizadas nos algoritmos da camada Model e também nas exibições dos resultados na camada View.
+* PokemonType.cs: Classe que guarda as constantes referentes ao tipo de pokemon.
+
+* **Data/Json** 
 – Contém as classes utilizadas para receber as informações enviadas pelas API OpenWeatherMap, e PokéAPI.
-**Data/Service**
--PokemonService.cs:  classe responsável por acessar as API assim como a implementação da lógica de negócio da aplicação relacionadas as informações referentes ao pokemon.
+
+* **Data/Service**
+* PokemonService.cs:  classe responsável por acessar as API assim como a implementação da lógica de negócio da aplicação relacionadas as informações referentes ao pokemon.
 
 ## Tecnologia:
--  ASP .NET Core MVC 5.
--  Linguagem C# 
-- Razor Engine View – inserir e manipular dados da View
-- Newtonsoft.Json -  acessar as API
+*  ASP .NET Core MVC 5.
+*  Linguagem C# 
+* Razor Engine View – inserir e manipular dados da View
+* Newtonsoft.Json -  acessar as API
 
 
 ## Setup:
-- Instalar o Microsoft Visual Studio Community 2019 ou outra versão compatível. É necessário que tenha instalado o módulo “ASP.NET and web development”, caso contrário será necessário instalar.
-- Fazer o clone ou download do projeto em uma pasta local.
-- Abrir o arquivo WeatherPockmonTest.sln no Visual Studio, compilar e executar o projeto. 
-- Ao executar a aplicação é carregado o IIS automaticamente e a página principal da aplicação ira se abrir no seu navegador favorito. 
-- A página principal irá apresentar um campo para entrar com nome da cidade e um botão para se fazer a pesquisa do pokemon que vive nesta cidade. 
-- O resultado da pesquisa vai ser exibido em uma outra página com as seguintes informações:
+* Instalar o Microsoft Visual Studio Community 2019 ou outra versão compatível. É necessário que tenha instalado o módulo “ASP.NET and web development”, caso contrário será necessário instalar.
+* Fazer o clone ou download do projeto em uma pasta local.
+* Abrir o arquivo WeatherPockmonTest.sln no Visual Studio, compilar e executar o projeto. 
+* Ao executar a aplicação é carregado o IIS automaticamente e a página principal da aplicação ira se abrir no seu navegador favorito. 
+* A página principal irá apresentar um campo para entrar com nome da cidade e um botão para se fazer a pesquisa do pokemon que vive nesta cidade. 
+* O resultado da pesquisa vai ser exibido em uma outra página com as seguintes informações:
 Cidade da pesquisa, se está chovendo ou não, temperatura e o pokemon que vive nesta cidade.
 
 
