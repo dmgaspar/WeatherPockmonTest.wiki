@@ -23,3 +23,10 @@ Abaixo encontra-se a regras para cada tipo:
 4. Usar as seguintes API para fazer a cunsulta do tempo e dos tipos de Pokémons que vivem naquela cidade.
 *	Para consultas de condições climáticas utilize a API [OpenWeatherMap](https://openweathermap.org/api);
 *	Para consultas de Pokémons utilize a API [PokéAPI](https://pokeapi.co/docs/v2.html/).
+
+5. Após a consulta deve-se exibir na tela:
+*	Temperatura atual da cidade em graus Celcius;
+*	Se está chovendo ou não;
+*	Nome do Pokémon seguindo as regras acima.
+
+
