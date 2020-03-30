@@ -45,7 +45,8 @@ HomeController: Essa classe é responsável por interpretar as ações do usuár
 
 ### Model:
 A camada modelo foi divido em alguns diretórios para facilitar a organização do projeto.
-**Data: **
+
+**Data:**
 *  PokemonInfo .cs: Esta classe guarda as informações que serão utilizadas nos algoritmos da camada Model e também nas exibições dos resultados na camada View.
 * PokemonType.cs: Classe que guarda as constantes referentes ao tipo de pokemon.
 
